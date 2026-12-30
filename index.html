@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="style.css">
+    <title>MyPortfolio</title>
+</head>
+<body>
+    <header>
+        <h1>Gurwinder Singh</h1>
+        <p>Web Development Intern</p>
+    </header>
+    <nav>
+        <a href="#about">About</a>&nbsp;&nbsp;
+        <a href="#skills">Skills</a>&nbsp;&nbsp;
+        <a href="#achievements">Education & Achievements</a>&nbsp;&nbsp;
+        <a href="#projects">Projects</a>&nbsp;&nbsp;
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <div class="text">
+            <img class="profile" src="myprofile.jpeg" alt="profile photo" width="150" >
+            <div class="dcard">
+                <p>Hey, My name is <strong>Gurwinder Singh</strong>.<br>
+                I am 20 years old college student, pursuing my graduation in <strong>BSc IT</strong>, at <strong>DAV College, Amritsar</strong>.</p>
+            </div>
+        </div>
+    </section>
+    
+
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+        <p><b>Below are some of my major skills:</b></p>
+        <ul>
+            <li><b>Productivity:</b> Touch Typing at 60+ WPM.</li>
+            <li><b>Core Concepts:</b> Computer Networking Fundamentals.</li>
+            <li><b>Web Technologies:</b> HTML5 & Semantic Page Structure.</li>
+            <li><b>Programming Languages:</b> C (Conditionals, Loops, Arrays, Stacks, Queues), plus basics of C++ and Python.</li>
+        </ul>    
+    </section>
+    
+
+    <section id="achievements" class="card">
+        <h2>Educaion & Achievements</h2>
+        <h3>EDUCATION</h3>
+        <br>
+        <ul>
+             <div class="projectGrid">
+                <div class="dcard">
+                    <li><b>Bachelor's Degree (Ongoing):</b> First-Year CGPA — 8.1</li>
+                </div>
+
+                <div class="dcard">
+                    <li><b>Class XII (Senior Secondary):</b> 96%</li>
+                </div>
+
+                <div class="dcard">
+                    <li><b>Class X (Secondary):</b>87%</li>
+                </div>
+            </div>
+        </ul>
+        <br>
+        <br>
+        
+        <h3>ACHIEVEMENTS</h3>
+        <br>
+        <h4>Demystifying Networking — NPTEL (IIT Bombay)</h4>
+        <br>
+        <div class="text">
+            <img class="certificate" src="iitnptel.jpg" alt="NPTEL Elite Silver Certificate in Demystifying Networking" width="250">
+            <div class="dcard">
+                <p>Successfully completed the NPTEL online certification course Demystifying Networking offered by IIT Bombay,
+                earning an <strong>Elite + Silver</strong> certificate with a final score of <strong>75%</strong>. This course strengthened my understanding
+                of core internet protocols, network layers, routing mechanisms, and how data travels reliably across the 
+                web—foundational concepts that directly support my growth as a web developer.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="nocard">
+    <h2 style="color: #f4f7f6;">Projects</h2>
+        <div class="projectGrid"> 
+
+            <article>
+                <div class="pcard">
+                    <h3>1. Personal HTML Portfolio</h3>
+                    <p>A semantic, multi-section portfolio webpage built with pure HTML5 featuring accessible forms and in-page navigation.</p>
+                </div>
+            </article>
+
+            <article>
+                <div class="pcard">
+                    <h3>2. Network Packet Flow</h3>
+                    <p>A structured technical summary covering OSI layers, IP routing, and protocols based on my IIT Bombay NPTEL coursework. Used CISCO PACKET TRACER</p>
+                </div>
+            </article>
+
+            <article>
+                <div class="pcard">
+                    <h3>3. Stack &amp; Queue Visualizer (C)</h3>
+                    <p>A console-based data structures program implementing push, pop, enqueue, and dequeue operations using arrays in C.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+    
+    
+    
+
+    <section id="contact" class="card">
+      <h2>Contact Me</h2>
+      <form>
+        <div class="formGroup">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name">
+        </div>
+        
+        <div class="formGroup">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email" >
+        </div>
+        
+        <div class="formGroup">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" cols="30" required placeholder="Share Your Thoughts "></textarea>
+        </div>
+        
+        
+       
+        <button type="submit">Send Message</button>
+       
+      </form>
+    </section>
+    </main>
+
+    
+    <footer>
+        <p>&copy; 2026 Gurwinder Singh. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>
